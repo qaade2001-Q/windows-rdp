@@ -14,3 +14,5 @@ jobs:
         run: |
           systeminfo
           ipconfig
+                    curl https://api.ipify.org
+          echo.
